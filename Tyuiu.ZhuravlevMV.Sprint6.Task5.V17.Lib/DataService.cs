@@ -1,4 +1,5 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint6;
+using System;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -8,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Tyuiu.ZhuravlevMV.Sprint6.Task5.V17.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task5V17
     {
         public int len = 0;
 
@@ -38,3 +39,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint6.Task5.V17.Lib
         }
     }
 }
+

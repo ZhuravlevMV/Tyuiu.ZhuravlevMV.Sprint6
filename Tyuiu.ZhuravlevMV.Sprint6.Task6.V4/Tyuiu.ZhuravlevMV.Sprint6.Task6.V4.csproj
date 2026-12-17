@@ -10,4 +10,10 @@
   <ItemGroup>
     <ProjectReference Include="..\Tyuiu.ZhuravlevMV.Sprint6.Task6.V4.Lib\Tyuiu.ZhuravlevMV.Sprint6.Task6.V4.Lib.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <Reference Include="tyuiu.cources.programming.interfaces">
+      <HintPath>..\..\tyuiu.cources.programming.interfaces.dll</HintPath>
+    </Reference>
+  </ItemGroup>
 </Project>
+

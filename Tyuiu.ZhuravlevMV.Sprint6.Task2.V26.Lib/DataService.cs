@@ -1,4 +1,5 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint6;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Tyuiu.ZhuravlevMV.Sprint6.Task2.V26.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task2V26
     {
         public double[] GetMassFunction(int startValue, int stopValue)
         {
@@ -26,3 +27,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint6.Task2.V26.Lib
         }
     }
 }
+

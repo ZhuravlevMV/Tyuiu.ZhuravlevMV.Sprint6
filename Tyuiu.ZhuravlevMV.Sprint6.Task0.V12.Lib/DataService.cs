@@ -1,4 +1,5 @@
-﻿using System;
+﻿using tyuiu.cources.programming.interfaces.Sprint6;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -6,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace Tyuiu.ZhuravlevMV.Sprint6.Task0.V12.Lib
 {
-    public class DataService
+    public class DataService : ISprint6Task0V12
     {
         public double Calculate(int x)
         {
@@ -15,3 +16,4 @@ namespace Tyuiu.ZhuravlevMV.Sprint6.Task0.V12.Lib
         }
     }
 }
+
