@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Tyuiu.ZhuravlevMV.Sprint6.Task0.V12.Lib
+{
+    public class DataService
+    {
+        public double Calculate(int x)
+        {
+            double res = (Math.Pow(x, 2) + 1) / Math.Sqrt(4 * Math.Pow(x, 2) - 3);
+            return Math.Round(res, 3);
+        }
+    }
+}
